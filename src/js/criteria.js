@@ -28,7 +28,7 @@ const CRITERIA = [
     summary: "Host evaporite formation properties governing thermodynamic conditions, structural capacity, and mineralogical suitability for secure CO₂ cavern leaching.",
     parameters: [],
     references: "",
-    helpText: CRITERION_HELP_PLACEHOLDER,
+    helpText: "Evaluates the geological characteristics of the host evaporite formation, including its depth, geometry, mineralogical composition, and lithological heterogeneity, considering their influence on cavern construction, storage capacity, and containment performance.",
     subcriteria: [
       {
         id: "A1",
@@ -46,7 +46,7 @@ const CRITERIA = [
           "Pre-salt: > 2,000 m evaporite (~45 MPa)"
         ],
         references: "A. M. Da Costa et al., 2019; Duffy et al., 2023; Mwakipunda et al., 2024",
-        helpText: "To maximize volumetric efficiency, CO2 must be injected and maintained in a supercritical state, establishing a strict minimum formation depth threshold of 800 m below sea level. At depths exceeding 800 m, subsurface pressure (> 7.39 MPa) and temperature (> 31.1 °C) ensure CO2 behaves as a dense fluid, yielding storage capacities of 600 to 900 kg CO2/m³. In offshore ultra-deepwater pre-salt settings, where thick evaporite sequences with over 2,000 m occur beneath substantial water columns, cavern design must accommodate high ambient lithostatic pressures (~45 MPa) through specialized geomechanical criteria to ensure long-term cavern stability and tightness. (A. M. Da Costa et al., 2019; Duffy et al., 2023; Mwakipunda et al., 2024)"
+        helpText: "Evaluates the depth of the host salt formation and its influence on subsurface pressure and temperature conditions, volumetric efficiency, and cavern stability. Sufficient depth is needed for CO₂ to be injected and maintained as a dense supercritical fluid, while in ultra-deepwater settings—where thick evaporite sequences occur beneath substantial water columns—cavern design must also accommodate ambient lithostatic pressures through specialized geomechanical criteria to maintain long-term stability and tightness."
       },
       {
         id: "A2",
@@ -63,7 +63,7 @@ const CRITERIA = [
           "Safe lateral buffer distances"
         ],
         references: "Li & Li, 2026; Liu et al., 2020; Mwakipunda et al., 2024",
-        helpText: "To guarantee geological containment, structural predictability, and adequate spatial room for cavern array development, the host evaporite formation must possess a minimum cumulative net salt height and a high diameter across a proven block area (typically > 2 to 5 km2) with minimal horizontal variations in height. High lateral coherence prevents structural disruption, such as flexure joints, faulting, or depositional pinch-outs, and provides sufficient salt mass to maintain safe lateral buffer distances from the salt margins, boundary shear zones, and adjacent caverns, thereby ensuring the long-term tightness of supercritical CO2 storage. (Li & Li, 2026; Liu et al., 2020; Mwakipunda et al., 2024)"
+        helpText: "Evaluates the cumulative net salt thickness, lateral extent, and horizontal uniformity of the host evaporite formation to support geological containment, structural predictability, and spatial room for cavern array development. High lateral coherence helps avoid structural disruptions—such as flexure joints, faulting, or depositional pinch-outs—and provides adequate salt mass to maintain lateral buffer distances from salt margins, boundary shear zones, and adjacent caverns, supporting long-term tightness of supercritical CO₂ storage."
       },
       {
         id: "A3",
@@ -80,7 +80,7 @@ const CRITERIA = [
           "Sediment bulking expansion on cavern floor"
         ],
         references: "Liu et al., 2020",
-        helpText: "To maximize net usable storage capacity and minimize floor sediment accumulation, the candidate evaporite formation should maintain a low proportion of insoluble constituents, mostly anhydrite (ideally below 30%, corresponding to a soluble mineral content exceeding 70%). During solution mining, these insoluble components fail to dissolve and collapse to the cavern floor, undergoing mechanical bulking governed by an expansion coefficient. This expanded sediment bed significantly reduces the residual effective cavern volume relative to the total mined volume, necessitating higher initial halite purity or enlarged leaching profiles to satisfy target operational volumes. (Liu et al., 2020)"
+        helpText: "Evaluates the proportion of insoluble mineral constituents, primarily anhydrite, within the host evaporite formation and its effect on usable storage capacity and floor sediment accumulation. During solution mining, insoluble components fail to dissolve and collapse to the cavern floor, undergoing mechanical bulking governed by an expansion coefficient. This expanded sediment bed reduces the residual effective cavern volume relative to the total mined volume, influencing the required halite purity or leaching profile to achieve target operational volumes."
       },
       {
         id: "A4",
@@ -97,7 +97,7 @@ const CRITERIA = [
           "Risk: Lateral flaring & asymmetric notches"
         ],
         references: "A. Da Costa et al., 2011; A. M. Da Costa et al., 2019; Neal et al., 1993; Pichat et al., 2024",
-        helpText: "To ensure symmetrical cavern leaching, geomechanical stability, and long-term fluid tightness, candidate storage evaporites must avoid intercalations of highly soluble salts that dissolve faster than halite (specifically potassium and magnesium bittern salts, such as carnallite and tachyhydrite). During solution mining, freshwater preferentially dissolves these highly soluble bittern salts, inducing uncontrolled lateral flaring, wall notching, and asymmetrical cavern geometries. Furthermore, carnallite and tachyhydrite exhibit viscoplastic creep strain rates nearly two orders of magnitude higher than halite under equivalent in-situ stress and temperature regimes. (A. Da Costa et al., 2011; A. M. Da Costa et al., 2019; Neal et al., 1993; Pichat et al., 2024)"
+        helpText: "Evaluates the presence of intercalated salts that dissolve faster than halite—specifically potassium and magnesium bittern salts such as carnallite and tachyhydrite—and their influence on leaching symmetry, geomechanical stability, and fluid tightness. During solution mining, freshwater preferentially dissolves these bittern salts, which can induce lateral flaring, wall notching, and asymmetrical cavern geometries. In addition, these salts exhibit higher viscoplastic creep strain rates than halite under equivalent in-situ stress and temperature regimes."
       },
       {
         id: "A5",
@@ -114,7 +114,7 @@ const CRITERIA = [
           "Geometry risk: Irregular leaching profiles"
         ],
         references: "Minougou et al., 2023; Zhang et al., 2021",
-        helpText: "Heterogeneities exert dual control on cavern performance: while the presence of non-salt interlayers (such as mudstone, carbonates, and basalts) may enhance geomechanical resistance to viscoplastic creep, reducing overall volume shrinkage and wall displacement, these interlayers also significantly reduce the initial storage volume of caverns. In addition, these heterogeneities are responsible for irregularly shaped caverns, which may lead to geomechanical problems during operation. (Minougou et al., 2023; Zhang et al., 2021)"
+        helpText: "Evaluates the proportion of non-salt interlayers—such as mudstone, carbonates, and basalts—within the salt formation and their dual influence on cavern performance. While non-salt interlayers may enhance geomechanical resistance to viscoplastic creep—reducing overall volume shrinkage and wall displacement—they also reduce initial usable storage volume and can produce irregularly shaped caverns that affect geomechanical behavior during operation."
       }
     ]
   },
@@ -128,7 +128,7 @@ const CRITERIA = [
     summary: "Geomechanical stress conditions, boundary clearances, thermal influences, and secondary sealing integrity ensuring cavern stability and gas tightness.",
     parameters: [],
     references: "",
-    helpText: CRITERION_HELP_PLACEHOLDER,
+    helpText: "Evaluates the geomechanical factors governing the mechanical stability and sealing integrity of salt caverns throughout their operational lifetime, addressing the in-situ stress regime, distance from geological discontinuities and salt boundaries, thermal conditions, and the presence of an additional geological sealing barrier.",
     subcriteria: [
       {
         id: "B1",
@@ -145,7 +145,7 @@ const CRITERIA = [
           "Sobpressão: Risco de fraturamento e vazamento"
         ],
         references: "Minougou et al., 2023; Mortazavi & Nasab, 2017; Jiang et al., 2026; T. Wang et al., 2019; P. V. M. Da Costa et al., 2020; Firme et al., 2019",
-        helpText: "Embora o comportamento viscoplástico da halita favoreça a redistribuição das tensões e o desenvolvimento de condições aproximadamente isotrópicas, regiões submetidas a tensões anisotrópicas ou próximas a estruturas tectônicas podem apresentar maiores concentrações de tensões e suscetibilidade à instabilidade (Minougou et al., 2023; Mortazavi & Nasab, 2017). Além disso, a diferença entre as tensões in situ e a pressão interna da caverna controla a deformação por fluência e a consequente redução de seu volume, enquanto pressões internas excessivas podem favorecer o desenvolvimento de fraturas e comprometer a estanqueidade (Jiang et al., 2026; T. Wang et al., 2019). Portanto, a seleção do local deve priorizar formações salinas geologicamente estáveis, com distribuição relativamente homogênea das tensões e condições que permitam estabelecer uma janela operacional de pressão segura durante a construção e o armazenamento de CO₂ (P. V. M. Da Costa et al., 2020; Firme et al., 2019)."
+        helpText: "Evaluates the natural stress distribution in the host salt formation and its influence on cavern stability and operational pressure limits. Although the viscoplastic behavior of halite favors stress redistribution toward approximately isotropic conditions, regions subjected to anisotropic stresses or located near tectonic structures may experience stress concentrations and increased susceptibility to instability. Moreover, the differential between in-situ stresses and internal cavern pressure governs creep deformation and cavern volume reduction, whereas excessive internal pressures can promote fracture initiation and affect sealing integrity, defining the safe operational pressure window during construction and CO₂ storage."
       },
       {
         id: "B2",
@@ -162,7 +162,7 @@ const CRITERIA = [
           "Fault separation: > 2.5× (standards) to 5× (conservative) diameter"
         ],
         references: "Chen et al., 2022; A. M. Da Costa et al., 2019; Wang et al., 2025",
-        helpText: "To safeguard structural containment and prevent stress-induced fluid migration along fault networks, candidate salt cavern locations must maintain adequate vertical and horizontal safety distances from geological faults and external salt boundaries. A protective halite thickness equivalent to three to five times the cavern diameter must be maintained in both vertical and horizontal directions. This separation applies to the distance between the cavern crown and the top of the salt structure, between the walls of adjacent caverns, and between the cavern walls and the lateral boundaries of the salt dome. (Chen et al., 2022; A. M. Da Costa et al., 2019)\n\nSimilarly, minimum safety distances from geological faults and fracture zones must be considered during site selection. Chen et al. (2022), citing Chinese technical safety specifications, indicate that the distance between a salt cavern and a fault system should exceed 2.5 times the cavern diameter to reduce the risk of fluid leakage along geological discontinuities. More conservatively, Wang et al. (2025) recommend a minimum separation of five times the cavern diameter from faults and fracture zones to ensure long-term stability and tightness."
+        helpText: "Evaluates the vertical and horizontal separation between the cavern and geological discontinuities or external salt boundaries to support structural containment and prevent stress-induced fluid migration. This separation considers the protective halite thickness between the cavern crown and the top of the salt structure, between the walls of adjacent caverns, between cavern walls and the lateral boundaries of the salt dome, and between the cavern and geological faults, fracture zones, sutures, or areas of intense folding."
       },
       {
         id: "B3",
@@ -179,7 +179,7 @@ const CRITERIA = [
           "Cyclic operations: Thermal shocks during injection/withdrawal"
         ],
         references: "Habbani et al., 2026",
-        helpText: "The geothermal gradient determines the initial temperature of the surrounding salt formation at cavern depth, directly influencing its thermomechanical behavior and long-term stability. Elevated temperatures accelerate rock salt creep, intensifying cavern wall convergence and the progressive reduction of usable storage volume. Furthermore, the thermal conductivity of rock salt exhibits a nonlinear dependence on temperature, complicating predictions of heat transfer and stress redistribution during rapid operational thermal fluctuations. Therefore, formation suitability assessments must consider both the in situ geothermal temperature and operationally induced thermal variations to minimize cavern convergence, damage accumulation, and loss of structural integrity (Habbani et al., 2026, p. 4264)."
+        helpText: "Evaluates the in-situ geothermal temperature of the surrounding salt formation at cavern depth as well as operationally induced thermal variations, considering their influence on thermomechanical behavior and long-term stability. Elevated temperatures accelerate rock salt creep, increasing cavern wall convergence and the progressive reduction of usable storage volume. Furthermore, the thermal conductivity of rock salt depends nonlinearly on temperature, influencing heat transfer, stress redistribution, and damage accumulation during rapid operational thermal fluctuations."
       },
       {
         id: "B4",
@@ -195,7 +195,7 @@ const CRITERIA = [
           "Historical precedent: Fractured caprocks linked to gas leakage"
         ],
         references: "Barron, 1994; Aminu et al., 2026; Qian et al., 2025; Bérest et al., 2019",
-        helpText: "Although the low permeability and self-sealing properties of halite allow salt caverns to retain stored gases without requiring an additional caprock, the presence of an intact, low-permeability sealing formation above a salt dome may provide an additional barrier against upward gas migration (Barron, 1994; Aminu et al., 2026). Nevertheless, Qian et al. (2025) emphasize the importance of rigorously evaluating caprock integrity in salt domes due to their complex structural characteristics and the associated risk of gas leakage. Furthermore, fractured or permeable caprocks may facilitate gas migration when connected to leakage pathways, as demonstrated by historical incidents involving salt dome storage caverns (Bérest et al., 2019). Therefore, the presence of a continuous and impermeable secondary sealing layer should be considered favorable when selecting suitable locations for salt cavern development."
+        helpText: "Evaluates the presence, continuity, permeability, and structural integrity of an overlying sealing formation (caprock) above the salt structure. Although the low permeability and self-sealing properties of halite allow salt caverns to retain stored gases without an additional caprock, an intact, continuous, low-permeability overlying formation can provide an additional barrier against upward gas migration. Conversely, fractured or permeable caprocks—especially in structurally complex salt domes—may facilitate gas migration if connected to leakage pathways."
       }
     ]
   },
@@ -209,7 +209,7 @@ const CRITERIA = [
     summary: "Structural and geomechanical traits of embedded non-salt layers (interlayers) controlling dissolution geometry, fracture risk, and interface integrity.",
     parameters: [],
     references: "",
-    helpText: CRITERION_HELP_PLACEHOLDER,
+    helpText: "Evaluates the characteristics of non-salt lithological interlayers within evaporite formations—specifically their lateral continuity, thickness, fracturing and permeability, and rock strength—considering their effects on cavern geometry, mechanical behavior, potential reinforcing effects, and containment integrity.",
     subcriteria: [
       {
         id: "C1",
@@ -225,7 +225,7 @@ const CRITERIA = [
           "Cyclic risk: Tensile fracturing and block detachment into cavity"
         ],
         references: "Duffy et al., 2023; Li & Li, 2026; Liu et al., 2020; Habbani et al., 2026; Zhang et al., 2021",
-        helpText: "The lateral continuity of interlayers influences the uniformity of the dissolution profile and stress distribution around the cavern (Duffy et al., 2023; Zhang et al., 2021). Continuous horizontal interlayers act as reinforcing layers, promoting a more uniform distribution of viscoplastic deformation in the surrounding halite and mitigating cavern volume shrinkage (Li & Li, 2026; Zhang et al., 2021). Conversely, discontinuous interlayers and lateral lithological variations can lead to the formation of undissolved overhangs and asymmetric wall ledges during solution mining (Duffy et al., 2023; Liu et al., 2020). During cyclic gas storage operations, rapid depressurization and thermal contraction can induce stress concentration around these irregularities, potentially triggering localized tensile fracturing, progressive damage accumulation, and eventual block detachment into the cavern cavity (Habbani et al., 2026; Zhang et al., 2021)."
+        helpText: "Evaluates the lateral continuity of non-salt interlayers and its influence on dissolution uniformity and stress distribution around the cavern. Continuous horizontal interlayers act as reinforcing layers that promote a more uniform distribution of viscoplastic deformation in the surrounding halite and help mitigate cavern volume shrinkage. Conversely, discontinuous interlayers and lateral lithological variations can produce undissolved overhangs and asymmetric wall ledges during solution mining, where rapid depressurization and thermal contraction during cyclic operations may induce stress concentrations, localized tensile fracturing, progressive damage accumulation, and block detachment into the cavity."
       },
       {
         id: "C2",
@@ -242,7 +242,7 @@ const CRITERIA = [
           "Thermal shock failure: Exceeds low tensile strength of salt"
         ],
         references: "Duffy et al., 2023; Liu et al., 2020; Li & Li, 2026; Habbani et al., 2026; Zhang et al., 2021",
-        helpText: "Interlayer thickness dictates dissolution kinetics, overhang stability, and net usable storage volume (Duffy et al., 2023; Liu et al., 2020). To ensure predictable mechanical breakdown during solution mining, individual interlayers should not exceed 7 m, with < 2 m preferred for high-integrity blocks (Liu et al., 2020). Thin interlayers (< 2 m) readily fracture and settle at the cavern base, forming a sediment bed that mechanically supports lower cavern walls (Li & Li, 2026; Zhang et al., 2021). Conversely, thick interlayers (> 7 m) resist collapse, creating cantilevered overhangs and roof projections (Duffy et al., 2023; Liu et al., 2020). During rapid gas depressurization, thermal shock exceeds the low tensile strength of rock salt, driving unstable crack propagation and block detachment into the cavity (Habbani et al., 2026; Zhang et al., 2021)."
+        helpText: "Evaluates the vertical thickness of individual non-salt interlayers and its influence on dissolution kinetics, overhang stability, and net usable storage volume. Thinner interlayers tend to fracture readily during solution mining and settle at the cavern base, forming a sediment bed that mechanically supports the lower walls. Conversely, thicker interlayers resist collapse and can form cantilevered overhangs and roof projections; during rapid gas depressurization, thermal shock can exceed the low tensile strength of rock salt, promoting crack propagation and block detachment into the cavity."
       },
       {
         id: "C3",
@@ -258,7 +258,7 @@ const CRITERIA = [
           "Cyclic fatigue: Pressure and thermal fluctuations aggravate pathways"
         ],
         references: "Chen et al., 2022; Minougou et al., 2023; Wang et al., 2025; Warren, 2017; Yan et al., 2022; Habbani et al., 2026; Da Costa et al., 2020",
-        helpText: "The presence of non-salt interlayers is an important consideration for salt cavern storage, as differences in their permeability and mechanical properties relative to halite may affect cavern stability and sealing performance, potentially creating preferential pathways for gas migration (Chen et al., 2022; Minougou et al., 2023; Wang et al., 2025). Although intact interlayers may exhibit sufficiently low permeability to restrict gas flow, their generally lower capacity for fracture closure and self-sealing compared with halite may allow fractures and associated permeability to persist under unfavorable conditions (Warren, 2017; Minougou et al., 2023). Furthermore, differences in creep behavior and mechanical properties between salt and non-salt interlayers may generate stress concentrations and microcracking along their interfaces, while pressure and temperature fluctuations during cavern operation can induce additional mechanical and thermal stresses that may promote fracture development and compromise sealing integrity (Yan et al., 2022; Minougou et al., 2023; Habbani et al., 2026). However, the extent to which these processes contribute to gas leakage depends on the properties and structural integrity of the interlayers and their interfaces with the surrounding salt (Chen et al., 2022; Wang et al., 2025). Therefore, the presence, permeability, spatial continuity, and mechanical integrity of non-salt interlayers and their interfaces should be carefully evaluated during site selection and cavern design to minimize potential gas leakage and ensure long-term containment integrity (Chen et al., 2022; Da Costa et al., 2020; Wang et al., 2025)."
+        helpText: "Evaluates the permeability, fracturing behavior, and structural integrity of non-salt interlayers and their interfaces with surrounding halite, considering their influence on cavern stability and sealing performance. Although intact interlayers may have sufficiently low permeability to restrict gas flow, their generally lower capacity for fracture closure and self-sealing compared with halite can allow fractures and associated permeability to persist, potentially creating preferential pathways for gas migration depending on the integrity of the interlayers and their salt interfaces."
       },
       {
         id: "C4",
@@ -274,7 +274,7 @@ const CRITERIA = [
           "Interface hazard: Shear stresses and localized failure from ductility contrast"
         ],
         references: "Zhang et al., 2021; Honório & Hajibeygi, 2024; Yang et al., 2013; Yan et al., 2022; Minougou et al., 2023",
-        helpText: "Assesses the mechanical strength and stiffness of non-salt interlayers and their interfaces with halite, including tensile and shear strength, cohesion, elastic modulus, and creep-rate contrasts. Depending on their lithology and mechanical properties, relatively stiff or slowly creeping interlayers may restrain salt deformation, reducing cavern volume shrinkage and the extent of plastic zones. Numerical simulations considering interlayer proportions of up to 30% have demonstrated these effects, although their magnitude depends on the specific geological and mechanical conditions (Zhang et al., 2021; Honório & Hajibeygi, 2024). Conversely, differences in deformability and creep behavior between interlayers and ductile halite can generate shear stresses and localized stress concentrations along their interfaces, potentially promoting mechanical damage, microcracking, and localized failure under unfavorable operating conditions (Yang et al., 2013; Yan et al., 2022; Minougou et al., 2023). Therefore, the suitability of salt formations for cavern storage depends not only on the mechanical strength of the interlayers but also on their deformation compatibility with the surrounding halite and the cohesion and shear resistance of their interfaces. These properties should be carefully evaluated under site-specific stress conditions and cyclic operating pressures to minimize localized mechanical damage and preserve long-term cavern integrity (Yang et al., 2013; Minougou et al., 2023)."
+        helpText: "Evaluates the mechanical strength, stiffness, and deformation compatibility of non-salt interlayers and their interfaces with halite—including tensile and shear strength, cohesion, elastic modulus, and creep-rate contrasts. Depending on lithology and mechanical properties, stiffer or more slowly creeping interlayers can restrain salt deformation, reducing cavern volume shrinkage and the extent of plastic zones. Conversely, contrasts in deformability and creep behavior between interlayers and ductile halite can generate shear stresses and localized stress concentrations along their interfaces, potentially causing mechanical damage, microcracking, and localized failure under site-specific stresses and cyclic operating pressures."
       }
     ]
   },
@@ -288,7 +288,7 @@ const CRITERIA = [
     summary: "External regional tectonic, seismic, and operational proximity risks affecting long-term basin stability and storage integrity.",
     parameters: [],
     references: "",
-    helpText: CRITERION_HELP_PLACEHOLDER,
+    helpText: "Evaluates external natural and anthropogenic conditions that may affect the structural stability and containment integrity of salt caverns, encompassing regional tectonics, seismicity, and proximity to pre-existing wells as potential sources of instability and CO₂ leakage.",
     subcriteria: [
       {
         id: "D1",
@@ -300,7 +300,7 @@ const CRITERIA = [
         summary: "Regional tectonic setting, active fault systems, and basin structural stability influencing geomechanical security.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates the regional tectonic setting and the stability of the salt body under extensional, compressional, or shear forces. Because halite flows under stress over geologic time, tectonic activity imposes differential loading that deforms the salt and can create an anisotropic stress regime. Positioning caverns near shear zones, deformed margins, or active faults can expose the cavity to asymmetric deformations, plastic zone expansion, structural instability under cyclic loading, and fault-related leakage pathways, whereas positioning within the massive inner core of the dome or diapir—away from structural boundaries and faults—supports isotropic, plastic stress accommodation."
       },
       {
         id: "D2",
@@ -312,7 +312,7 @@ const CRITERIA = [
         summary: "History, magnitude, and frequency of natural or induced seismic events in the evaporite basin area.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates regional seismic activity and the dynamic response of the rock mass, considering how Peak Ground Acceleration (PGA) acts differently depending on the depth of the salt body. Seismic wave energy undergoes kinematic attenuation along the overlying sedimentary package, and in deeper salt formations the thickness and stiffness of the halite—combined with the absence of free-surface amplification—help mitigate earthquake-induced stresses and displacements, provided the cavern is isolated from faults susceptible to dynamic reactivation. Nevertheless, strong earthquakes can still induce shear stress concentrations and plastic deformations, particularly at the bottom and internal walls of the cavern, at geometric transitions, and along lithologic interlayers."
       },
       {
         id: "D3",
@@ -324,7 +324,7 @@ const CRITERIA = [
         summary: "Clearance distance and density of existing drilled wells with potential for fluid migration or pressure leakage.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates the distance from and density of pre-existing, legacy, or abandoned wells penetrating the salt formation and their potential to act as anthropogenic leakage pathways. Traditional Portland cement in aging wells can undergo thermo-chemical degradation when exposed to supercritical CO₂, evolving into permeable vertical conduits, while contemporary CO₂-resistant materials still face uncertainties under long-term coupled thermo-mechanical fatigue. Additionally, dense well networks can increase local stress concentrations, raising the susceptibility of adjacent casings to shear failure driven by viscoplastic salt creep."
       },
       {
         id: "D4",
@@ -350,7 +350,7 @@ const CRITERIA = [
     summary: "Integrated evaluation of economic feasibility, environmental stewardship, social stakeholder perception, and regulatory governance.",
     parameters: [],
     references: "",
-    helpText: CRITERION_HELP_PLACEHOLDER,
+    helpText: "Evaluates broader non-technical conditions affecting the implementation of salt cavern CO₂ storage projects across their full lifecycle, addressing financial feasibility, environmental impacts, social acceptability, and regulatory and institutional readiness.",
     subcriteria: [
       {
         id: "E1",
@@ -362,7 +362,7 @@ const CRITERIA = [
         summary: "Economic viability, capital expenditure (CAPEX), operational costs (OPEX), and investment return metrics.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates the financial feasibility of salt cavern CO₂ storage by considering capital expenditure (CAPEX), operational costs (OPEX), transportation infrastructure, and economic interactions with offshore oil and gas production. Offshore cavern development involves specialized drilling, seawater injection systems, sonar monitoring, corrosion-resistant well completions, and subsea installation and maintenance, while proximity to existing production facilities such as FPSOs can reduce subsea pipeline lengths and infrastructure costs. In addition, diverting CO₂-rich gas streams to nearby salt caverns instead of repeatedly reinjecting them into producing reservoirs for enhanced oil recovery (EOR) can help alleviate gas-separation constraints, manage processing costs, and sustain hydrocarbon production."
       },
       {
         id: "E2",
@@ -374,7 +374,7 @@ const CRITERIA = [
         summary: "Environmental impact mitigation, marine ecosystem preservation, and project net carbon footprint reduction.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates environmental impacts across all stages of the project, from seismic data acquisition, construction, and solution mining to operation, decommissioning, and post-closure monitoring. Offshore seismic surveys can generate underwater noise causing behavioral disturbances, acoustic masking, and physiological stress in marine mammals, fish, and invertebrates, while vessel operations and equipment deployment contribute to atmospheric emissions and localized seabed disturbance. During cavern leaching, seawater intake can affect marine organisms through entrainment and impingement, and brine disposal may alter local salinity, chemical composition, and seawater quality, particularly affecting benthic communities. The criterion also considers contamination risks linked to well integrity failures, CO₂ leakage, loss of cavern tightness, and operational accidents."
       },
       {
         id: "E3",
@@ -386,7 +386,7 @@ const CRITERIA = [
         summary: "Public and stakeholder social acceptance, transparent community engagement, and broader societal benefit.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates the social feasibility and acceptability of salt cavern CO₂ storage projects, considering public perception, stakeholder engagement, socioeconomic impacts, and potential conflicts with existing economic activities. Public acceptance is influenced by perceived environmental and safety risks, trust in project developers and regulatory institutions, transparency in decision-making, and prior experiences with industrial activities. Although offshore sites are located farther from populated areas, project development can still affect coastal communities and maritime activities—such as fisheries and navigation—making it relevant to consider interactions with marine resource users, local socioeconomic benefits, safety concerns, and stakeholder participation."
       },
       {
         id: "E4",
@@ -398,7 +398,7 @@ const CRITERIA = [
         summary: "Compliance with regulatory frameworks, offshore licensing processes, and international carbon storage safety standards.",
         parameters: [],
         references: "",
-        helpText: CRITERION_HELP_PLACEHOLDER
+        helpText: "Evaluates the regulatory, legal, and institutional readiness required to permit, monitor, and govern offshore salt cavern CO₂ storage projects throughout their full lifecycle. This encompasses the feasibility of obtaining environmental licenses and regulatory authorizations for cavern construction, solution mining (leaching), and CO₂ injection and storage; the presence of pre-existing exploration rights, hydrocarbon concessions, or competing subsurface uses; the clarity of applicable regulatory rules, jurisdictional competence, and overall legal certainty; the feasibility of meeting ongoing obligations for subsurface monitoring, mechanical integrity inspection, regulatory reporting, and incident response; and the definition of long-term legal responsibilities and financial guarantees during active operation, cavern closure, and post-closure stewardship."
       }
     ]
   }

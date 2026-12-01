@@ -137,15 +137,15 @@ const CRITERIA = [
         name: "In-situ stress regime",
         fullName: "B1. In-situ stress regime",
         description: "Three-dimensional stress state and safe operating pressure window during construction and storage.",
-        summary: "Formações estáveis com distribuição homogênea de tensões permitem estabelecer uma janela operacional de pressão segura, equilibrando perda de volume por fluência e risco de fraturamento.",
+        summary: "Stable formations with a uniform stress distribution allow a safe operating pressure window to be established, balancing volume loss due to creep against fracturing risk.",
         parameters: [
-          "Redistribuição: Halita favorece estado isotrópico",
-          "Risco anisotrópico: Concentração de tensões e instabilidade",
-          "Janela operacional: Tensão in situ vs. pressão interna",
-          "Sobpressão: Risco de fraturamento e vazamento"
+          "Redistribution: Halite favors an isotropic stress state",
+          "Anisotropic risk: Stress concentration and instability",
+          "Operating window: In-situ stress vs. internal pressure",
+          "Overpressure: Risk of fracturing and leakage"
         ],
         references: "Minougou et al., 2023; Mortazavi & Nasab, 2017; Jiang et al., 2026; T. Wang et al., 2019; P. V. M. Da Costa et al., 2020; Firme et al., 2019",
-        helpText: "Evaluates the natural stress distribution in the host salt formation and its influence on cavern stability and operational pressure limits. Although the viscoplastic behavior of halite favors stress redistribution toward approximately isotropic conditions, regions subjected to anisotropic stresses or located near tectonic structures may experience stress concentrations and increased susceptibility to instability. Moreover, the differential between in-situ stresses and internal cavern pressure governs creep deformation and cavern volume reduction, whereas excessive internal pressures can promote fracture initiation and affect sealing integrity, defining the safe operational pressure window during construction and CO₂ storage."
+        helpText: "Evaluates the natural stress distribution in the host salt formation and its influence on cavern stability and operational pressure limits. Although the viscoplastic behavior of halite favors stress redistribution toward approximately isotropic conditions, regions subjected to anisotropic stresses or located near tectonic structures may experience stress concentrations and increased susceptibility to instability. Moreover, the differential between in-situ stresses and internal cavern pressure governs creep deformation and cavern volume reduction, whereas excessive internal pressures can promote fracture initiation and affect sealing integrity."
       },
       {
         id: "B2",
@@ -330,10 +330,10 @@ const CRITERIA = [
         id: "D4",
         code: "D4",
         parentCode: "D",
-        name: "Proximidade de áreas com acumulações de hidrocarbonetos",
-        fullName: "D4. Proximidade de áreas com acumulações de hidrocarbonetos",
-        description: "Proximidade de áreas com acumulações de hidrocarbonetos e potenciais interferências operacionais.",
-        summary: "Proximidade de reservatórios e áreas com acumulações ativas de óleo e gás, avaliando potenciais interferências operacionais.",
+        name: "Proximity to areas with hydrocarbon accumulations",
+        fullName: "D4. Proximity to areas with hydrocarbon accumulations",
+        description: "Proximity to areas with hydrocarbon accumulations and potential operational interference.",
+        summary: "Proximity to reservoirs and areas with active oil and gas accumulations, assessing potential operational interference.",
         parameters: [],
         references: "",
         helpText: CRITERION_HELP_PLACEHOLDER

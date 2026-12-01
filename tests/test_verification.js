@@ -115,7 +115,7 @@ const expectedHierarchy = [
   ['Geological Formation', ['Formation Depth', 'Geometry: Net Thickness and Lateral Extension', 'Insoluble salt Content', 'Highly soluble salts', 'Lithological Heterogeneity Ratio']],
   ['Formation Geomechanics', ['In-situ stress regime', 'Distance from faults and salt structure boundaries', 'Geothermal gradient and temperature effects', 'Secondary seal']],
   ['Lithological Heterogeneity Characteristics', ['Lateral continuity', 'Thickness', 'Fracturing and permeability', 'Rock strength']],
-  ['External Risk Factors', ['Associated tectonics', 'Regional seismicity', 'Proximity to wells', 'Proximidade de áreas com acumulações de hidrocarbonetos']],
+  ['External Risk Factors', ['Associated tectonics', 'Regional seismicity', 'Proximity to wells', 'Proximity to areas with hydrocarbon accumulations']],
   ['Economic, Environmental, Social, and Governance (E-ESG) Criteria', ['Economics', 'Environmental', 'Social', 'Governance']]
 ];
 assert.deepEqual(CRITERIA.map((criterion) => [criterion.name, criterion.subcriteria.map((item) => item.name)]), expectedHierarchy);
